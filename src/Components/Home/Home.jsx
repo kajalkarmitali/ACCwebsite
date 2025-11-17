@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react"
 import './Home.css'
+import Prop1 from "../Prop1/Prop1";
 
 const Home = () => {
   return (
@@ -10,6 +11,7 @@ const Home = () => {
       </div>
       {/* hero section End ------------------------------------------------------------------------------------------*/}
 
+      <Prop1 heading='ACC : Courses'/>
       {/* card section start ----------------------------------------------------------------------------------------*/}
       <div className="flex cardsec">
 

@@ -1,8 +1,9 @@
+import Prop1 from '../Prop1/Prop1';
 import './About.css'
 const About =()=>{
     return(
         <div>
-
+            <Prop1 heading="ACC: About us "/>
             <div className="flex Mdiv">
 
                 <div>

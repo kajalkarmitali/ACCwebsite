@@ -7,6 +7,7 @@ import Contact from "./Components/Contact/Contact";
 import Gallary from "./Components/Gallary/Gallary";
 import Video from "./Components/Video/Video";
 
+
 function App() {
   return (
     <div className="App">

@@ -1,6 +1,9 @@
+import Prop1 from "../Prop1/Prop1";
+
 const Gallary = () => {
   return (
     <div>
+      <Prop1 heading='ACC : Photo Gallary'/>
       <div className="flex m-4 bg-red-100 justify-center">
         <div>
           <img

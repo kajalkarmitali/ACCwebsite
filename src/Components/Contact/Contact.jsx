@@ -1,6 +1,9 @@
+import Prop1 from "../Prop1/Prop1";
+
 const Contact = () => {
   return (
     <div>
+      <Prop1 heading="ACC : Contact Us"/>
       <div className="flex p-5 justify-center ">
         <div>
           <img
